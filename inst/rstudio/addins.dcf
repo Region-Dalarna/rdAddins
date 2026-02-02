@@ -1,0 +1,4 @@
+Name: Turn backslashes into slashes
+Description: Ersätter \ med / i markerad text
+Binding: toForwardSlashes
+Interactive: false
